@@ -21,7 +21,7 @@ employees = [
 def home():
     return jsonify({
         "message": "Employee Management Application",
-        "version": "v1"
+        "version": "v2"
     })
 
 
